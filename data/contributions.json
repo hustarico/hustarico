@@ -1,17 +1,17 @@
 {
   "username": "hustarico",
-  "generated_at": "2026-12-05T04:58:24Z",
+  "generated_at": "2026-12-06T04:38:50Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 351,
-  "active_days": 200,
+  "total_contributions": 352,
+  "active_days": 201,
   "avg_per_active_day": 1.8,
   "current_streak": {
-    "length": 12,
+    "length": 13,
     "start": "2026-11-23",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "longest_streak": {
     "length": 120,
@@ -23,10 +23,6 @@
     "count": 17
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 5
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 4
+      "total": 5
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
